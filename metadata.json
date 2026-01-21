@@ -1,0 +1,5 @@
+{
+  "name": "TubeGenius Automation",
+  "description": "A YouTube automation tool that generates scripts, viral hooks, SEO metadata, and human-like voiceover text using Gemini AI.",
+  "requestFramePermissions": []
+}
